@@ -1,0 +1,73 @@
+img { border-radius: 20px; box-shadow: 0 4px 8px; margin-top: 10px !important}
+p, li, h2 { padding-left: 6px}
+summary { padding-left: 8px; line-height: 2; user-select: none; cursor: pointer; outline: none; display: list-item; width: fit-content; -webkit-tap-highlight-color: transparent}
+summary:focus { outline: none}
+@media screen and (min-width: 1024px)
+{
+    body {
+        zoom: 1.7
+    }
+}
+@media screen and (max-width: 480px) {
+    body, html {
+        font-size: 100%;
+        overflow-x: hidden !important;
+    }
+    #I1 {
+        display: none
+    }
+    #I2 {
+        display: none
+    }
+    img {
+        width: 320px !important
+    }
+}
+@media screen and (width: 320px) {
+    img {
+        width: 300px !important;
+    }
+}
+@media screen and (min-width: 768px) and (max-width: 1023px)
+{
+    body {
+        font-size: 16px;
+    }
+}
+body, html {
+    margin: 0;
+    font-size: Arial, sans-serif;
+    overflow-x: hidden;
+}
+body, html {
+    overflow-x: hidden
+}
+@media screen and (min-width: 2000px) {
+    #I1 {
+        border-radius: 0; 
+        box-shadow: 0px 0px 0px; 
+        width: 40px; 
+        height: 40px; 
+        margin-left: 520px !important; 
+        position: absolute; 
+        top: -6px; 
+        z-index: 1005;
+    }
+    #I2 {
+       border-radius: 0; 
+       box-shadow: 0px 0px 0px; 
+       width: 40px; 
+       height: 40px; 
+       margin-left: 950px !important; 
+       position: absolute; 
+       top: -6px; 
+       z-index: 1005;
+    }
+    img:not(.no-edit) {
+        width: 600px !important;
+        height: 550px !important;
+    }
+    p, h2, summary {
+        font-size: 30px !important
+    }
+}
